@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <div class="search">
+      <h1>Weather Dashboard</h1>
+      <div class="search-bar">
+        <input id="city-input" type="text" placeholder="Enter city name" />
+        <button id="search-btn">Search</button>
+      </div>
+      <div id="error" class="error hidden"></div>
+    </div>
+
+    <section class="card hidden" id="weather-card">
+      <div class="card-top">
+        <div class="location">
+          <h2 id="city">-</h2>
+          <div id="datetime" class="datetime">-</div>
+        </div>
+        <div class="icon-temp">
+          <img id="icon" src="" alt="weather icon" />
+          <div class="temp"><span id="temp">-</span>°C</div>
+        </div>
+      </div>
+
+      <div class="card-body">
+        <div class="description" id="description">-</div>
+        <div class="details">
+          <div>Humidity: <span id="humidity">-</span>%</div>
+          <div>Wind: <span id="wind">-</span> m/s</div>
+        </div>
+      </div>
+    </section>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <footer class="footer">Powered by OpenWeatherMap</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

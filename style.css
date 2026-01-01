@@ -1,0 +1,33 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+:root{--card-bg:rgba(255,255,255,0.08);--glass:rgba(255,255,255,0.06);--accent:#7dd3fc}
+html,body,#root{height:100%}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#0f172a 100%);color:#e6eef8;padding:24px}
+.app{width:100%;max-width:920px}
+.search{margin-bottom:20px;text-align:center}
+.search h1{font-size:1.6rem;margin-bottom:12px}
+.search-bar{display:flex;gap:8px;justify-content:center}
+.search-bar input{width:260px;max-width:60%;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:inherit}
+.search-bar button{padding:10px 16px;border-radius:10px;border:none;background:var(--accent);color:#032;cursor:pointer;font-weight:600}
+.error{color:#ffb4b4;margin-top:10px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));backdrop-filter: blur(6px);border-radius:14px;padding:18px;box-shadow:0 8px 24px rgba(2,6,23,0.6)}
+.card-top{display:flex;justify-content:space-between;align-items:center}
+.location h2{font-size:1.4rem}
+.datetime{font-size:0.9rem;color:#cbd5e1;margin-top:4px}
+.icon-temp{display:flex;align-items:center;gap:12px}
+.icon-temp img{width:96px;height:96px}
+.temp{font-size:2.2rem;font-weight:700}
+.card-body{margin-top:14px;border-top:1px dashed rgba(255,255,255,0.04);padding-top:12px}
+.description{font-size:1.05rem;margin-bottom:8px;text-transform:capitalize}
+.details{display:flex;gap:20px;color:#cbd5e1}
+.footer{margin-top:16px;text-align:center;color:#94a3b8;font-size:0.85rem}
+.loader{width:56px;height:56px;border-radius:50%;border:6px solid rgba(255,255,255,0.08);border-top-color:var(--accent);margin:20px auto;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hidden{display:none}
+
+/* Responsive */
+@media (max-width:720px){
+  .search-bar{flex-direction:column;gap:8px}
+  .search-bar input{max-width:100%;width:100%}
+  .card-top{flex-direction:column;align-items:flex-start}
+  .icon-temp{align-self:flex-end}
+}
